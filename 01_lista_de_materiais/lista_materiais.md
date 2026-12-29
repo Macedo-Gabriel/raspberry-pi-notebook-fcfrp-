@@ -1,4 +1,4 @@
-# Lista de Materiais (BOM — Bill of Materials)
+# Lista de Materiais
 
 Lista de componentes eletrônicos e estruturais utilizados na construção do mini notebook com Raspberry Pi, comparando o custo de aquisição utilizado na reprodução do protótipo (**Cotação A**) e os menores preços encontrados no mercado até novembro de 2026 (**Cotação B**).
 
